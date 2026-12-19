@@ -1,0 +1,51 @@
+ffu2_fq_tick = {
+    if = {
+        limit = {
+            is_ai = no
+            check_variable = {
+                ffu2_fq_queue^num > 0
+            }
+            ffu2_fq_supported = yes
+            NOT = {
+                has_country_flag = ffu2_fq_paused
+            }
+
+            ffu2_fq_idle = yes
+        }
+
+        clr_country_flag = ffu2_fq_blocked
+        set_temp_variable = {
+            ffu2_fq_stop = 0
+        }
+
+        # Completed/manual selections are drained in one tick, without skipping blocked prerequisites.
+        while_loop_effect = {
+            limit = {
+                check_variable = {
+                    ffu2_fq_queue^num > 0
+                }
+
+                check_variable = {
+                    ffu2_fq_stop = 0
+                }
+            }
+
+            break = ffu2_fq_stop
+            set_temp_variable = {
+                ffu2_fq_head = ffu2_fq_queue^0
+            }
+
+            set_temp_variable = {
+                ffu2_fq_stop = 1
+            }
+
+            meta_effect = {
+                text = {
+                    ffu2_fq_process_[id] = yes
+                }
+
+                id = "[?ffu2_fq_head|0]"
+            }
+        }
+    }
+}

@@ -1,0 +1,52 @@
+defined_text = {
+    name = ffu2_fq_status
+    text = {
+        trigger = {
+            has_country_flag = ffu2_fq_moving
+        }
+
+        localization_key = ffu2_fq_moving
+    }
+
+    text = {
+        trigger = {
+            has_country_flag = ffu2_fq_paused
+        }
+
+        localization_key = ffu2_fq_status_paused
+    }
+
+    text = {
+        trigger = {
+            has_country_flag = ffu2_fq_blocked
+        }
+
+        localization_key = ffu2_fq_status_blocked
+    }
+
+    text = {
+        localization_key = ffu2_fq_status_ready
+    }
+}
+
+defined_text = {
+    name = ffu2_fq_pause_label
+    text = {
+        trigger = { has_country_flag = ffu2_fq_paused }
+        localization_key = ffu2_fq_pause_on
+    }
+    text = {
+        localization_key = ffu2_fq_pause_off
+    }
+}
+
+defined_text = {
+    name = ffu2_fq_queue_position
+    text = {
+        trigger = {
+            set_temp_variable = { ffu2_fq_display_position = i }
+            add_to_temp_variable = { ffu2_fq_display_position = 1 }
+        }
+        localization_key = ffu2_fq_position_value
+    }
+}

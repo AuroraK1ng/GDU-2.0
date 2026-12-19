@@ -1,0 +1,5 @@
+# Active focus marker provided by the gain_focus static modifier (FFU 2).
+ffu2_fq_idle = {
+    set_temp_variable = { ffu2_fq_active_value = modifier@ffu2_fq_active_marker }
+    check_variable = { ffu2_fq_active_value < 0.5 }
+}

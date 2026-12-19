@@ -1,0 +1,93 @@
+ffu2_fq_move = {
+    set_temp_variable = {
+        ffu2_fq_target = i
+    }
+
+    set_temp_variable = {
+        ffu2_fq_source = -1
+    }
+
+    for_each_loop = {
+        array = ffu2_fq_queue
+        value = ffu2_fq_move_value
+        index = ffu2_fq_move_index
+        if = {
+            limit = {
+                check_variable = {
+                    ffu2_fq_picked = ffu2_fq_move_value
+                }
+            }
+
+            set_temp_variable = {
+                ffu2_fq_source = ffu2_fq_move_index
+            }
+        }
+    }
+
+    if = {
+        limit = {
+            check_variable = {
+                ffu2_fq_source > -1
+            }
+
+            check_variable = {
+                ffu2_fq_target > -1
+            }
+
+            check_variable = {
+                ffu2_fq_target < ffu2_fq_queue^num
+            }
+        }
+
+        while_loop_effect = {
+            limit = {
+                NOT = {
+                    check_variable = {
+                        ffu2_fq_source = ffu2_fq_target
+                    }
+                }
+            }
+
+            set_temp_variable = {
+                ffu2_fq_neighbor = ffu2_fq_source
+            }
+
+            if = {
+                limit = {
+                    check_variable = {
+                        ffu2_fq_source < ffu2_fq_target
+                    }
+                }
+
+                add_to_temp_variable = {
+                    ffu2_fq_neighbor = 1
+                }
+            }
+
+            else = {
+                subtract_from_temp_variable = {
+                    ffu2_fq_neighbor = 1
+                }
+            }
+
+            set_temp_variable = {
+                ffu2_fq_displaced = ffu2_fq_queue^ffu2_fq_neighbor
+            }
+
+            set_variable = {
+                ffu2_fq_queue^ffu2_fq_source = ffu2_fq_displaced
+            }
+
+            set_variable = {
+                ffu2_fq_queue^ffu2_fq_neighbor = ffu2_fq_picked
+            }
+
+            set_temp_variable = {
+                ffu2_fq_source = ffu2_fq_neighbor
+            }
+        }
+
+        clr_country_flag = ffu2_fq_blocked
+        ffu2_fq_reindex = yes
+    }
+}

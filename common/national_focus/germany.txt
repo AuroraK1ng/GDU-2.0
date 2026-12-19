@@ -139,7 +139,7 @@ focus_tree = {
 
 	focus = {
 		id = GER_four_year_plan
-		icon = GFX_goal_goring_plan
+		icon = GFX_GDU_reworked_GER_four_year_plan
 		prerequisite = { focus = GER_rhineland }
 		x = 3
 		y = 1
@@ -155,7 +155,7 @@ focus_tree = {
 
 	focus = {
 		id = GER_west_wall
-		icon = GFX_goal_generic_construct_military
+		icon = GFX_GDU_reworked_GER_west_wall
 		prerequisite = { focus = GER_army_innovation }
 		x = -3
 		y = 1
@@ -379,7 +379,7 @@ focus_tree = {
 
 	focus = {
 		id = GER_autarky
-		icon = GFX_goal_ger_autarchy
+		icon = GFX_GDU_reworked_GER_autarky
 		prerequisite = { focus = GER_four_year_plan }
 		x = 0
 		y = 1
@@ -418,7 +418,7 @@ focus_tree = {
 
 	focus = {
 		id = GER_hermann_goring_werke
-		icon = GFX_GER_state_owned_military_industrial_complex
+		icon = GFX_GDU_reworked_GER_hermann_goring_werke
 		dynamic = yes
 		prerequisite = { focus = GER_autarky }
 		x = 2
@@ -497,7 +497,7 @@ focus_tree = {
 
 	focus = {
 		id = GER_kdf_wagen
-		icon = GFX_kdf_wagen
+		icon = GFX_GDU_reworked_GER_kdf_wagen
 		dynamic = yes
 		prerequisite = { focus = GER_hermann_goring_werke }
 		x = 0
@@ -624,7 +624,7 @@ activate_mission = GER_relocate_industry_from_friesland
 
 	focus = {
 		id = GER_synthetic_rubber
-		icon = GFX_GER_ig_faben_rubber_specialization
+		icon = GFX_GDU_reworked_GER_synthetic_rubber
 		prerequisite = { focus = GER_autarky }
 		x = 0
 		y = 1
@@ -706,7 +706,7 @@ activate_mission = GER_relocate_industry_from_friesland
 
 	focus = {
 		id = GER_coal_liquidization
-		icon = GFX_GER_ig_faben_oil_specialization
+		icon = GFX_GDU_reworked_GER_synthetic_rubber
 		prerequisite = { focus = GER_synthetic_rubber}
 		x = 0
 		y = 2
@@ -753,7 +753,7 @@ activate_mission = GER_relocate_industry_from_friesland
 
 	focus = {
 		id = GER_extra_tech_slot
-		icon = GFX_focus_research
+		icon = GFX_GDU_reworked_GER_extra_tech_slot
 		text = extra_tech_slot
 		prerequisite = { focus = GER_kdf_wagen }
 		x = -1
@@ -773,7 +773,7 @@ activate_mission = GER_relocate_industry_from_friesland
 
 	focus = {
 		id = GER_autobahn
-		icon = GFX_goal_ger_infrastructure
+		icon = GFX_GDU_reworked_GER_autobahn
 		prerequisite = { focus = GER_autarky }
 		x = -2
 		y = 1
@@ -854,7 +854,7 @@ activate_mission = GER_relocate_industry_from_friesland
 
 	focus = {
 		id = GER_german_war_economy
-		icon = GFX_goal_ger_war_industry
+		icon = GFX_GDU_reworked_GER_german_war_economy
 		prerequisite = { focus = GER_autobahn }
 		x = 0
 		y = 1
@@ -974,7 +974,7 @@ activate_mission = GER_relocate_industry_from_friesland
 
 	focus = {
 		id = Victory_in_France 
-		icon = GFX_goal_strike_france
+		icon = GFX_GDU_reworked_Victory_in_France
 		prerequisite = { focus = GER_german_war_economy }
 		x = 1
 		y = 1
@@ -1051,7 +1051,7 @@ activate_mission = GER_relocate_industry_from_friesland
 
 	focus = {
 		id = GER_tactical_air_effort
-		icon = GFX_goal_junkers_2
+		icon = GFX_GDU_reworked_GER_tactical_air_effort
 		prerequisite = { focus = GER_air_innovation }
 		mutually_exclusive = { focus = GER_strategic_air_effort }
 		x = 1
@@ -1089,7 +1089,7 @@ activate_mission = GER_relocate_industry_from_friesland
 
 	focus = {
 		id = GER_long_range_escorts
-		icon = GFX_ger_long_range_escorts
+		icon = GFX_GDU_reworked_GER_long_range_escorts
 		prerequisite = { focus = GER_tactical_air_effort focus = GER_strategic_air_effort }
 		x = -1
 		y = 1
@@ -1115,7 +1115,7 @@ activate_mission = GER_relocate_industry_from_friesland
 	focus = {
 		id = GER_naval_air_effort
 		text = naval_air_effort
-		icon = GFX_ger_arado
+		icon = GFX_GDU_reworked_GER_naval_air_effort
 		prerequisite = { focus = GER_strategic_air_effort focus = GER_tactical_air_effort }
 		x = 0
 		y = 2
@@ -1140,7 +1140,7 @@ activate_mission = GER_relocate_industry_from_friesland
 
 	focus = {
 		id = GER_strategic_air_effort
-		icon = GFX_goal_heinkel_2
+		icon = GFX_GDU_reworked_GER_strategic_air_effort
 		prerequisite = { focus = GER_air_innovation }
 		mutually_exclusive = { focus = GER_tactical_air_effort }
 		x = -1
@@ -1188,7 +1188,7 @@ activate_mission = GER_relocate_industry_from_friesland
 
 	focus = {
 		id = GER_soviet_treaty
-		icon = GFX_SOV_molotov_ribbentrop_research_pact
+		icon = GFX_GDU_reworked_GER_soviet_treaty
 		prerequisite = { focus = GER_army_innovation }
 
 		x = 0
@@ -1224,7 +1224,7 @@ activate_mission = GER_relocate_industry_from_friesland
 
 	focus = {
 		id = GER_air_innovation_2
-		icon = GFX_goal_ger_bf
+		icon = GFX_GDU_reworked_GER_air_innovation_2
 		prerequisite = { focus = GER_strategic_air_effort focus = GER_tactical_air_effort }
 		x = 0
 		y = 2
@@ -1341,7 +1341,7 @@ activate_mission = GER_relocate_industry_from_friesland
 	}
 	focus = {
 		id = GER_Luftwaffe
-		icon = GFX_goal_luftwaffe
+		icon = GFX_GDU_reworked_GER_Luftwaffe
 		prerequisite = { focus = GER_Axis_power }
 		x = 2
 		y = 1
@@ -1374,7 +1374,7 @@ activate_mission = GER_relocate_industry_from_friesland
 	}
 	focus = {
 		id = GER_war_in_the_east
-		icon = GFX_focus_ger_bulwark_against_bolshevism
+		icon = GFX_GDU_reworked_GER_war_in_the_east
 		prerequisite = { focus = GER_Axis_power }
 		x = 0
 		y = 1
@@ -1393,7 +1393,7 @@ activate_mission = GER_relocate_industry_from_friesland
 	}
 	focus = {
 		id = GER_Reequip_Opel_Blitz
-		icon = GFX_Generic_German_Soldiers2
+		icon = GFX_GDU_reworked_GER_Reequip_Opel_Blitz
 		prerequisite = { focus = GER_battle_russia  focus = GER_battle_russia2 }
 		x = 0
 		y = 2
@@ -1673,7 +1673,7 @@ activate_mission = GER_relocate_industry_from_friesland
 	
 	focus = {
 		id = GER_Reequip_Panzers
-		icon = GFX_ger_goal_heavy_tank
+		icon = GFX_GDU_reworked_GER_Reequip_Panzers
 		prerequisite = { focus = GER_Reequip_Opel_Blitz focus = GER_Reequip_Luftwaffe focus = GER_ostarbeiter }
 		x = 1
 		y = 1
@@ -1702,7 +1702,7 @@ activate_mission = GER_relocate_industry_from_friesland
 	}
 	focus = {
 		id = GER_East_Hospitals
-		icon = GFX_ger_achtung_panzer
+		icon = GFX_GDU_reworked_GER_East_Hospitals
 		prerequisite = { focus = GER_Reequip_Opel_Blitz focus = GER_Reequip_Luftwaffe focus = GER_ostarbeiter }
 		x = 1
 		y = 1
@@ -1729,7 +1729,7 @@ activate_mission = GER_relocate_industry_from_friesland
 	}
 	focus = {
 		id = GER_battle_russia
-		icon = GFX_goal_ger_rasaineinei2
+		icon = GFX_GDU_reworked_GER_battle_russia
 		relative_position_id = GER_war_in_the_east
 		prerequisite = { focus = GER_war_in_the_east }
 		mutually_exclusive = { focus = GER_battle_russia2 }
@@ -1771,7 +1771,7 @@ activate_mission = GER_relocate_industry_from_friesland
 	}
 	focus = {
 		id = GER_battle_russia2
-		icon = GFX_goal_ger_rasaineinei2
+		icon = GFX_GDU_reworked_GER_battle_russia2
 		relative_position_id = GER_war_in_the_east
 		prerequisite = { focus = GER_war_in_the_east }
 		mutually_exclusive = { focus = GER_battle_russia }
@@ -1987,7 +1987,7 @@ activate_mission = GER_relocate_industry_from_friesland
 
 	focus = {
 		id = GER_anschluss
-		icon = GFX_anschluss
+		icon = GFX_GDU_reworked_GER_anschluss
 		prerequisite = { focus = GER_rhineland }
 		available = {
 			GER = {
@@ -2312,7 +2312,7 @@ activate_mission = GER_relocate_industry_from_friesland
 
 	focus = {
 		id = GER_danzig_or_war
-		icon = GFX_goal_fall_weiss
+		icon = GFX_GDU_reworked_GER_danzig_or_war
 		prerequisite = { focus = GER_mol_rib_pact }
 		will_lead_to_war_with = POL
 		available = {
@@ -2484,7 +2484,7 @@ activate_mission = GER_relocate_industry_from_friesland
 	
 		focus = {
 		id = GER_ussr_war_goal
-		icon = GFX_fuhrer_directive21
+		icon = GFX_GDU_reworked_GER_ussr_war_goal
 		prerequisite = { focus = GER_war_with_france }
 
 		cancel = {
@@ -3173,7 +3173,7 @@ activate_mission = GER_relocate_industry_from_friesland
 	
 	focus = {
 		id = GER_fall_blau
-		icon = GFX_focus_ger_stalingrad
+		icon = GFX_GDU_reworked_GER_fall_blau
 		prerequisite = { focus = GER_ussr_war_goal }
 
 		cancel = {
@@ -3195,7 +3195,7 @@ activate_mission = GER_relocate_industry_from_friesland
 	}
 	focus = { #should already be signed in 39
 		id = GER_mol_rib_pact
-		icon = GFX_SOV_molotov_ribbentrop
+		icon = GFX_GDU_reworked_GER_mol_rib_pact
 		prerequisite = { focus = GER_demand_memel }
 		prerequisite = { focus = GER_end_of_czechoslovakia }
 		available = {
@@ -3389,7 +3389,7 @@ activate_mission = GER_relocate_industry_from_friesland
 
 	focus = {
 		id = GER_demand_sudetenland
-		icon = GFX_Noras_munichconference
+		icon = GFX_GDU_reworked_GER_demand_sudetenland
 		prerequisite = { focus = GER_anschluss }
 		will_lead_to_war_with = CZE
 		will_lead_to_war_with = FRA
@@ -3510,7 +3510,7 @@ activate_mission = GER_relocate_industry_from_friesland
 
 	focus = {
 		id = GER_end_of_czechoslovakia
-		icon = GFX_GER_czech
+		icon = GFX_GDU_reworked_GER_end_of_czechoslovakia
 		prerequisite = { focus = GER_demand_sudetenland }
 		relative_position_id = GER_anschluss
 		available = {
@@ -3938,7 +3938,7 @@ activate_mission = GER_relocate_industry_from_friesland
 
 	focus = {
 		id = GER_plan_z
-		icon = GFX_german_goal_raeder_plan
+		icon = GFX_GDU_reworked_GER_plan_z
 		prerequisite = { focus = GER_naval_effort }
 		prerequisite = { focus = GER_naval_air_effort }
 		relative_position_id = GER_naval_rearmament
@@ -4306,7 +4306,7 @@ activate_mission = GER_relocate_industry_from_friesland
 
 	focus = {
 		id = GER_flak_36
-		icon = GFX_GER_air_defence
+		icon = GFX_GDU_reworked_GER_flak_36
 		relative_position_id = GER_army_innovation
 		prerequisite = { focus = GER_army_innovation }
 		prerequisite = { focus = GER_air_innovation }
@@ -4451,7 +4451,7 @@ activate_mission = GER_relocate_industry_from_friesland
 
 	focus = {
 		id = GER_foreign_ss
-		icon = GFX_ger_sign_up_lads
+		icon = GFX_GDU_reworked_GER_foreign_ss
 		relative_position_id = GER_army_innovation
 		prerequisite = { focus = GER_army_innovation }
 		x = -1

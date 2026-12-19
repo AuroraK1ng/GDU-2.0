@@ -1,0 +1,161 @@
+scripted_gui = {
+    ffu2_fq_open_gui = {
+        context_type = national_focus_context
+        window_name = ffu2_fq_open_window
+        parent_window_name = nationalfocusview
+        ai_enabled = {
+            always = no
+        }
+
+        visible = {
+            is_ai = no
+            tag = ROOT
+            ffu2_fq_supported = yes
+        }
+
+        effects = {
+            ffu2_fq_open_click = {
+                if = {
+                    limit = {
+                        has_country_flag = ffu2_fq_open
+                    }
+
+                    clr_country_flag = ffu2_fq_open
+                }
+
+                else = {
+                    ffu2_fq_reindex = yes
+                    set_country_flag = ffu2_fq_open
+                }
+                add_to_variable = { ffu2_fq_ui_revision = 1 }
+            }
+        }
+    }
+
+    ffu2_fq_panel_gui = {
+        context_type = national_focus_context
+        window_name = ffu2_fq_panel
+        dirty = ffu2_fq_ui_revision
+        parent_window_name = nationalfocusview
+        ai_enabled = {
+            always = no
+        }
+
+        visible = {
+            is_ai = no
+            tag = ROOT
+            ffu2_fq_supported = yes
+            has_country_flag = ffu2_fq_open
+        }
+
+        triggers = {
+            ffu2_fq_first_visible = {
+                check_variable = {
+                    i = 0
+                }
+            }
+
+            ffu2_fq_selected_visible = {
+                has_country_flag = ffu2_fq_moving
+                check_variable = {
+                    ffu2_fq_picked = v
+                }
+            }
+        }
+
+        properties = {
+            ffu2_fq_icon = {
+                image = "[ffu2_fq_focus_icon]"
+            }
+        }
+
+        effects = {
+            ffu2_fq_pick_click = {
+                if = {
+                    limit = {
+                        has_country_flag = ffu2_fq_moving
+                    }
+
+                    if = {
+                        limit = {
+                            NOT = {
+                                check_variable = {
+                                    ffu2_fq_picked = v
+                                }
+                            }
+                        }
+
+                        ffu2_fq_move = yes
+                    }
+
+                    clr_country_flag = ffu2_fq_moving
+                }
+
+                else = {
+                    set_variable = {
+                        ffu2_fq_picked = v
+                    }
+
+                    set_country_flag = ffu2_fq_moving
+                }
+            }
+
+            ffu2_fq_close_click = {
+                clr_country_flag = ffu2_fq_moving
+                clr_country_flag = ffu2_fq_open
+                add_to_variable = { ffu2_fq_ui_revision = 1 }
+            }
+
+            ffu2_fq_clear_click = {
+                clr_country_flag = ffu2_fq_moving
+                clear_array = ffu2_fq_queue
+                ffu2_fq_reindex = yes
+                clr_country_flag = ffu2_fq_blocked
+            }
+
+            ffu2_fq_pause_click = {
+                if = {
+                    limit = {
+                        has_country_flag = ffu2_fq_paused
+                    }
+
+                    clr_country_flag = ffu2_fq_paused
+                }
+
+                else = {
+                    set_country_flag = ffu2_fq_paused
+                }
+
+                add_to_variable = { ffu2_fq_ui_revision = 1 }
+            }
+
+            ffu2_fq_remove_click = {
+                clr_country_flag = ffu2_fq_moving
+                if = {
+                    limit = {
+                        check_variable = { i < ffu2_fq_queue^num }
+                    }
+                    remove_from_array = {
+                        array = ffu2_fq_queue
+                        index = i
+                    }
+                }
+
+                clr_country_flag = ffu2_fq_blocked
+                ffu2_fq_reindex = yes
+            }
+
+        }
+
+        dynamic_lists = {
+            ffu2_fq_queue_grid = {
+                array = ffu2_fq_queue
+                country_scope_entry_container = ffu2_fq_queue_entry
+                change_scope = no
+                value = v
+                index = i
+            }
+        }
+    }
+
+}

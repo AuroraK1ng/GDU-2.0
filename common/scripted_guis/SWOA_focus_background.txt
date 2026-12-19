@@ -1,6 +1,6 @@
 scripted_gui = {
 	SWOA_focus_background = {
-		context_type = player_context
+		context_type = national_focus_context
 		parent_window_name = "a_focus_background"
 		window_name = "SWOA_focus_background_container"
 
@@ -11,7 +11,7 @@ scripted_gui = {
 
 		properties = {
 			SWOA_focus_background_image = {
-				image = "[THIS.GetFocusBG]"
+				image = "[GetFocusBG]"
 			}
 		}
 	}

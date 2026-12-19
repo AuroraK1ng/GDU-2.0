@@ -16,6 +16,7 @@ guiTypes = {
 
 		instantTextboxType = {
 			name = "title"
+			alwaystransparent = yes
 			#position = {x=22 y=5}
 			position = {x=3 y=4}
 			font = "hoi_18mbs"
@@ -146,8 +147,17 @@ guiTypes = {
 
 		containerWindowType = {
 			name = "a_focus_background"
-			position = { x = 0 y = 60 }
-			size = { width = 1920 height = 1080 }
+			position = { x = 0 y = 47 }
+			size = { width = 100%% height = 100%% }
+			background = {
+				name = "Background"
+				quadTextureSprite ="GFX_tiled_bg"
+			}
+
+			background = {
+				name = "Background"
+				quadTextureSprite ="GFX_tiled_focus_bg"
+			}
 		}
 
 		containerWindowType = {
@@ -159,14 +169,10 @@ guiTypes = {
 			verticalScrollbar = "right_vertical_slider"
 			horizontalScrollbar = "bottom_horizontal_slider"
 
+			# Keep the scrollable tree mouse-active over the country artwork.
 			background = {
 				name = "Background"
-				quadTextureSprite ="GFX_tiled_bg"
-			}
-
-			background = {
-				name = "Background"
-				quadTextureSprite ="GFX_tiled_focus_bg"
+				quadTextureSprite = "GFX_tiled_window_transparent"
 			}
 
 			containerWindowType = {
