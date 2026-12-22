@@ -438,7 +438,7 @@ NDefines.NAir.STRATEGIC_BOMBER_NUKE_AIR_SUPERIORITY = 0.5
 NDefines.NAir.NAVAL_KAMIKAZE_DAMAGE_MULT = 5.0  -- vanilla is like 20
 NDefines.NAir.AA_INDUSTRY_AIR_DAMAGE_FACTOR = -0.12 -- -0.12 vanilla, per level AA state 
 
-NDefines.NAir.DISRUPTION_FACTOR_CARRIER = 20.0							-- multiplier on disruption damage to scale its effects on carrier vs carrier planes
+NDefines.NAir.DISRUPTION_FACTOR_CARRIER = 2.0							-- multiplier on disruption damage to scale its effects on carrier vs carrier planes
 
 NDefines.NAir.DISRUPTION_FACTOR = 7  -- (4 -> 7) with decent radar coverage equal amounts of fighters vs naval bombers will disrupt almost all naval bombers if not escorted, with low detection very few bombers are intercepted still
 NDefines.NAir.ESCORT_FACTOR = 2.5 -- (2 -> 3) to make sure that escorted planes are still capable of bombing, with equal escorts/interceptors most of bombers get through Keep in mind that these values will also affect how cas/tac/strat bombers work, they make escorting planes much more important (which imo is 100% fine)
@@ -451,7 +451,7 @@ NDefines.NAir.AIR_WING_MAX_STATS_SPEED = 25000
 
 NDefines.NAir.DETECT_CHANCE_FROM_AIRCRAFTS_EFFECTIVE_COUNT = 1
 NDefines.NAir.COMBAT_MULTIPLANE_CAP = 1.6
-NDefines.NAir.AIR_COMBAT_FINAL_DAMAGE_SCALE = 0.2  -- 0.015	 % how many max disrupted only planes are allowed to die in a single combat
+NDefines.NAir.AIR_COMBAT_FINAL_DAMAGE_SCALE = 0.15  -- 0.015	 % how many max disrupted only planes are allowed to die in a single combat
 
 NDefines.NAir.DISRUPTION_DETECTION_FACTOR = 1.0
 NDefines.NNavy.ENEMY_AIR_SUPERIORITY_IMPACT = -0.85        		-- effect on ship efficiency due to enemy air superiorty
@@ -836,3 +836,7 @@ NDefines.NFactions.MAX_NUM_MEDIUM_TERM_GOALS = 0
 NDefines.NFactions.MAX_NUM_LONG_TERM_GOALS = 0
 NDefines.NFactions.PASSIVE_INITIATIVE_GENERATION = 0
 NDefines.NFactions.PEACE_CONFERENCE_MAX_DISCOUNT = 0
+
+NDefines.NMilitary.PLANNING_SPEED_NO_HQ_SCALING = 1
+NDefines.NMilitary.PLANNING_CAP_NO_HQ_SCALING = 1
+NDefines.NMilitary.COHESION_IMMOBILE_PLANNING_SPEED_MULTIPLIER = 1
